@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(193, 10, 71);
+    font-size: 4vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+}
+
+.box1 {
+    width: 90%;
+    height: 80%;
+    background-color: rgb(252, 7, 88);
+    text-align: center;
+    padding: 30px;
+}
+
+select {
+    font-size: 30px;
+    color: white;
+    background-color: rgb(227, 43, 105);
+    border: none;
+    border-radius: 10px;
+    display: inline;
+}
+
+
+
+.box2,
+#box3,
+#box4,
+#box5,
+#box6,
+#box7,
+#box8,
+#box9,
+.box10,
+#box11 {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(193, 10, 71);
+    text-align: center;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#box3 .card {
+    width: 80%;
+    height: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 20px;
+}
+
+#box3 .card button {
+    padding: 20px 30px;
+    border-radius: 20px;
+    scale: 1;
+}
+
+#box3 .card button:active {
+    scale: 0.85;
+}
+
+#box3 .card h1 {
+    font-size: 8vw;
+}
+
+.dark {
+    background-color: black;
+    color: white;
+}
+
+.light {
+    background-color: white;
+    color: black;
+}
+
+label {
+    font-size: 6vw;
+    font-weight: bold;
+}
+
+#inputFile {
+    display: none;
+}
+
+.Upload {
+    font-size: 2vw;
+    font-weight: bold;
+    border-radius: 10px;
+    border: 1px solid black;
+    padding: 10px;
+    background-color: rgb(227, 15, 86);
+}
+
+.Upload:hover {
+    background-color: rgb(248, 9, 88);
+}
+
+.square {
+    position: absolute;
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+    border: 3px solid goldenrod;
+    background-color: rgb(194, 5, 68);
+}
+
+.line {
+    text-decoration: line-through;
+}
+
+#box6 ul,
+#box9 h1,
+#box9 span {
+    font-size: 50px;
+    color: white;
+}
+
+#box7,
+#box8 {
+    background-color: #ebeade;
+}
+
+.container1,
+.container4 {
+    width: 80%;
+    height: 80%;
+    background-color: #154D71;
+}
+
+.container2,
+.container5 {
+    width: 60%;
+    height: 60%;
+    background-color: #1C6EA4;
+}
+
+.container3,
+.container6 {
+    width: 40%;
+    height: 40%;
+    background-color: #33A1E0;
+}
+
+.container3 button,
+.container6 button {
+    padding: 10px 20px;
+    margin-top: 30px;
+}
+
+#box9 {
+    display: block;
+}
+
+#box9 textarea {
+    height: 60%;
+    width: 80%;
+    color: black;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+#box9 input,
+#box9 textarea,
+.container3 button,
+.container6 button {
+    border: none;
+    border-radius: 10px;
+}
+
+#box9 input {
+    padding: 15px;
+    margin-bottom: 20px;
+    display: block;
+    margin-left: 500px;
+}
+
+#box9 h1 {
+    padding: 10px;
+}
+
+.download-box {
+    background: #2c2c2c;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+.download-box h3 {
+    margin: 0 0 1rem;
+    font-size: 1.2rem;
+}
+
+.progress-bar {
+    background: #444;
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+    height: 12px;
+    margin-bottom: 0.75rem;
+}
+
+.progress-bar .fill {
+    background: #00c4ff;
+    height: 100%;
+    width: 0%;
+    transition: width 1s ease-in-out;
+}
+
+.percent {
+    font-size: 0.9rem;
+}
+
